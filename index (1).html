@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXE — Premium Lifestyle Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Free shipping on orders over $150 &nbsp;·&nbsp; New arrivals every Friday &nbsp;·&nbsp; 30-day returns &nbsp;·&nbsp; Members get 15% off &nbsp;·&nbsp;</span>
+      <span>Free shipping on orders over $150 &nbsp;·&nbsp; New arrivals every Friday &nbsp;·&nbsp; 30-day returns &nbsp;·&nbsp; Members get 15% off &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+  <button class="bar-close" aria-label="Close announcement">×</button>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-mark">✦</span>
+    <span class="logo-text">LUXE</span>
+  </div>
+  <div class="nav-links">
+    <a href="#" class="nav-link" data-filter="all">All</a>
+    <a href="#" class="nav-link" data-filter="new">New In</a>
+    <a href="#" class="nav-link" data-filter="clothing">Clothing</a>
+    <a href="#" class="nav-link" data-filter="accessories">Accessories</a>
+    <a href="#" class="nav-link" data-filter="home">Home</a>
+    <a href="#" class="nav-link" data-filter="beauty">Beauty</a>
+  </div>
+  <div class="nav-actions">
+    <button class="icon-btn" id="search-toggle" aria-label="Search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    </button>
+    <button class="icon-btn" id="wishlist-btn" aria-label="Wishlist">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span class="badge" id="wishlist-count">0</span>
+    </button>
+    <button class="icon-btn cart-icon-btn" id="cart-toggle" aria-label="Cart">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="badge" id="cart-count">0</span>
+    </button>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-inner">
+    <a href="#" data-filter="all">All Products</a>
+    <a href="#" data-filter="new">New In</a>
+    <a href="#" data-filter="clothing">Clothing</a>
+    <a href="#" data-filter="accessories">Accessories</a>
+    <a href="#" data-filter="home">Home</a>
+    <a href="#" data-filter="beauty">Beauty</a>
+  </div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="search-overlay">
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Search for anything…" autocomplete="off" />
+    <button class="search-close" id="search-close">×</button>
+  </div>
+  <div class="search-suggestions">
+    <span>Popular:</span>
+    <button class="suggestion-pill" data-filter="new">New Arrivals</button>
+    <button class="suggestion-pill" data-filter="clothing">Knitwear</button>
+    <button class="suggestion-pill" data-filter="accessories">Bags</button>
+    <button class="suggestion-pill" data-filter="beauty">Skincare</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-media">
+    <div class="hero-gradient"></div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Summer Collection 2025</p>
+    <h1 class="hero-title">
+      <em>Refined</em> living,<br/>beautifully made.
+    </h1>
+    <p class="hero-body">Curated objects for a considered life — crafted with intention, worn with ease.</p>
+    <div class="hero-ctas">
+      <button class="btn-primary" data-scroll="products">Shop the Edit</button>
+      <button class="btn-ghost" data-scroll="lookbook">View Lookbook</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">4.8★</span><span class="stat-label">Customer Rating</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">12k+</span><span class="stat-label">Happy Customers</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">220+</span><span class="stat-label">Unique Products</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- CATEGORY PILLS -->
+<section class="category-strip">
+  <div class="category-grid">
+    <button class="cat-card active" data-filter="all">
+      <span class="cat-icon">🌿</span>
+      <span class="cat-name">All</span>
+    </button>
+    <button class="cat-card" data-filter="new">
+      <span class="cat-icon">✨</span>
+      <span class="cat-name">New In</span>
+    </button>
+    <button class="cat-card" data-filter="clothing">
+      <span class="cat-icon">👗</span>
+      <span class="cat-name">Clothing</span>
+    </button>
+    <button class="cat-card" data-filter="accessories">
+      <span class="cat-icon">👜</span>
+      <span class="cat-name">Accessories</span>
+    </button>
+    <button class="cat-card" data-filter="home">
+      <span class="cat-icon">🏺</span>
+      <span class="cat-name">Home</span>
+    </button>
+    <button class="cat-card" data-filter="beauty">
+      <span class="cat-icon">🌸</span>
+      <span class="cat-name">Beauty</span>
+    </button>
+  </div>
+</section>
+
+<!-- SORT & FILTER BAR -->
+<section class="filter-bar" id="products">
+  <div class="filter-bar-inner">
+    <p class="results-count"><span id="count-num">24</span> Products</p>
+    <div class="filter-controls">
+      <button class="filter-chip active" data-price="all">All Prices</button>
+      <button class="filter-chip" data-price="low">Under $50</button>
+      <button class="filter-chip" data-price="mid">$50–$150</button>
+      <button class="filter-chip" data-price="high">$150+</button>
+    </div>
+    <select class="sort-select" id="sort-select">
+      <option value="featured">Featured</option>
+      <option value="price-asc">Price: Low–High</option>
+      <option value="price-desc">Price: High–Low</option>
+      <option value="newest">Newest First</option>
+      <option value="rating">Top Rated</option>
+    </select>
+  </div>
+</section>
+
+<!-- PRODUCT GRID -->
+<section class="products-section">
+  <div class="products-grid" id="products-grid">
+    <!-- JS injected -->
+  </div>
+  <div class="no-results" id="no-results" style="display:none">
+    <p>No products match your filter.</p>
+    <button class="btn-primary" onclick="resetFilters()">Clear Filters</button>
+  </div>
+</section>
+
+<!-- FEATURED BANNER -->
+<section class="featured-banner" id="lookbook">
+  <div class="featured-left">
+    <div class="featured-image-stack">
+      <div class="fi fi-1"></div>
+      <div class="fi fi-2"></div>
+      <div class="fi fi-label">SS25</div>
+    </div>
+  </div>
+  <div class="featured-right">
+    <p class="eyebrow">The Edit</p>
+    <h2>Quiet luxury.<br/><em>Loud craft.</em></h2>
+    <p>Each piece in our summer edit is made with deadstock and organic fabrics sourced from family-run mills in Portugal, Japan, and India.</p>
+    <ul class="feature-list">
+      <li>✦ Deadstock & GOTS-certified organic materials</li>
+      <li>✦ Carbon-neutral shipping on every order</li>
+      <li>✦ Repairs for life on every garment</li>
+    </ul>
+    <button class="btn-primary" data-filter="new">Shop New Arrivals</button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="testimonials-header">
+    <p class="eyebrow">What people say</p>
+    <h2>Loved by thousands</h2>
+  </div>
+  <div class="testimonials-track" id="testimonials-track">
+    <!-- JS injected -->
+  </div>
+  <div class="testimonials-dots" id="testimonials-dots"></div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <div class="newsletter-text">
+      <p class="eyebrow">Join the Community</p>
+      <h2>Be first to know.</h2>
+      <p>New drops, exclusive member discounts, and behind-the-scenes from our makers.</p>
+    </div>
+    <form class="newsletter-form" id="newsletter-form">
+      <div class="newsletter-input-wrap">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </div>
+      <p class="newsletter-disclaimer">No spam, ever. Unsubscribe anytime.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo"><span class="logo-mark">✦</span> LUXE</div>
+      <p>Refined living, beautifully made. Objects that outlast trends.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Pinterest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.87 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.58 2.26-.87 3.52-.25 1.05.52 1.91 1.55 1.91 1.86 0 3.11-2.39 3.11-5.22 0-2.15-1.46-3.76-4.1-3.76-2.99 0-4.85 2.23-4.85 4.72 0 .86.25 1.46.64 1.93.18.22.21.3.14.56-.04.18-.15.62-.19.79-.06.25-.25.34-.46.25-1.31-.53-1.92-1.97-1.92-3.58 0-2.66 2.24-5.86 6.7-5.86 3.57 0 5.93 2.59 5.93 5.38 0 3.69-2.04 6.46-5.03 6.46-1.01 0-1.95-.54-2.27-1.16l-.63 2.42c-.23.87-.68 1.73-1.1 2.42.83.25 1.7.39 2.61.39 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#">New Arrivals</a>
+        <a href="#">Clothing</a>
+        <a href="#">Accessories</a>
+        <a href="#">Home & Living</a>
+        <a href="#">Beauty</a>
+        <a href="#">Sale</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#">Shipping & Returns</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Product Care</a>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="#">Our Story</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Makers</a>
+        <a href="#">Press</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 LUXE. All rights reserved.</p>
+    <div class="payment-icons">
+      <span class="payment-badge">VISA</span>
+      <span class="payment-badge">MC</span>
+      <span class="payment-badge">AMEX</span>
+      <span class="payment-badge">PayPal</span>
+      <span class="payment-badge">Apple Pay</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>Your Cart <span id="cart-item-count-label">(0)</span></h3>
+    <button class="cart-close" id="cart-close">×</button>
+  </div>
+  <div class="cart-body" id="cart-body">
+    <div class="cart-empty" id="cart-empty">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <p>Your cart is empty</p>
+      <button class="btn-primary" id="cart-shop-btn">Start Shopping</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+  </div>
+  <div class="cart-footer" id="cart-footer" style="display:none">
+    <div class="cart-promo">
+      <input type="text" placeholder="Promo code" id="promo-input" />
+      <button id="promo-apply">Apply</button>
+    </div>
+    <div class="cart-summary">
+      <div class="summary-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span id="cart-shipping">Free</span></div>
+      <div class="summary-row summary-total"><span>Total</span><span id="cart-total">$0.00</span></div>
+    </div>
+    <button class="btn-primary checkout-btn">Proceed to Checkout</button>
+    <button class="btn-ghost continue-btn" id="cart-continue">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- PRODUCT QUICK VIEW MODAL -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="product-modal">
+    <button class="modal-close" id="modal-close">×</button>
+    <div class="modal-inner" id="modal-inner">
+      <!-- JS injected -->
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="app.js"></script>
+</body>
+</html>
